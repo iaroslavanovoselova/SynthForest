@@ -4,7 +4,7 @@
 
 <sup>1</sup>RIKEN AIP, Japan · <sup>2</sup>ETH Zürich, Switzerland · <sup>3</sup>The University of Tokyo, Japan
 
-[CV4EO @ WACV 2027](https://geoai.ornl.gov/cv4eo-wacv/)  · [Paper](PAPER_URL) · [Dataset](https://huggingface.co/datasets/novoselova/synthforest) · [Model weights](https://huggingface.co/novoselova/synthforest)
+[CV4EO @ WACV 2027](https://geoai.ornl.gov/cv4eo-wacv/)  · [Paper](https://arxiv.org/abs/2612.03462) · [Dataset](https://huggingface.co/datasets/novoselova/synthforest) · [Model weights](https://huggingface.co/novoselova/synthforest)
 
 <p align="center">
   <img src="docs/assets/pipeline.png" width="85%" alt="SynthForest generation workflow">
@@ -148,6 +148,22 @@ src/synthforest/
 ├── postprocessing/      downsampling and tiling of rendered scenes
 └── training/            datasets, models, training, evaluation
 tests/                   unit tests (CPU, no data required)
+```
+
+## Citation
+
+If you use SynthForest in your research, please cite:
+
+```bibtex
+@misc{novoselova2026synthforest,
+  title         = {SynthForest: A Multi-Task Synthetic Dataset for Real-World Forest Vision},
+  author        = {Iaroslava Novoselova and Jian Song and Naoto Yokoya},
+  year          = {2026},
+  eprint        = {2612.03462},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.03462}
+}
 ```
 
 ## License and acknowledgements
